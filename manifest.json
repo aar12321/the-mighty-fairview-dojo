@@ -1,0 +1,37 @@
+{
+  "business": "The Mighty Fairview Dojo",
+  "vertical": "health",
+  "category": "Martial arts studio",
+  "city": "Camden NJ",
+  "slug": "the-mighty-fairview-dojo",
+  "art_direction": "Care blue daycare/clinic; clear family-friendly",
+  "theme_key": "care-blue",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#121820",
+    "paper": "#F5F7FA",
+    "accent": "#2563EB",
+    "secondary": "#10B981"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(856) 986-3108",
+    "address": "1390 Collings Rd, Camden NJ 08104",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
